@@ -5,13 +5,13 @@ Welcome to the PixCrawl wiki! This Wiki is occasionally maintained to guide you 
 This part ensures that you satisfy all the prerequisites of using Pixcrawl. Although some part of my program ensures that the buildup process won't be too complicated, it has been proved by some around me that few people know anything about Python's virtual environment and browsers' user profiles, or even running the python program through command line. Therefore, in this section, it will not only tell you about how to set up a proper python environment, but will also guide you to type properly in command lines to have the program work.
 It includes:
 
-> How to setup a virtual environment manually in Python
+* How to setup a virtual environment manually in Python
 
-> How to use Python to run `.py`-extended files
+* How to use Python to run `.py`-extended files
 
-> How to recognize command line arguments
+* How to recognize command line arguments
 
-> How to use pixcrawl properly
+* How to use pixcrawl properly
 
 # Command line interface introduction
 
@@ -39,11 +39,25 @@ It includes:
 In this part, we discuss the main theme of designing each of the file included. It tells you what I was thinking when I programmed that module. Moreover, if you were me who wish to devise a better crawler continually, you should have taken my thoughts into account through scanning this section.
 It includes:
 
-> cli.py
+* cli.py
 
-> strformat.py
+* strformat.py
 
-> 
+* check_browser.py
+
+* preinit.py
+
+* crawler.py
+
+* native_crawler.py
+
+* pixiv_crawler.py
+
+* doujin.py
+
+* downloader.py
+
+* database.py 
 
 # Unsolved problems
 
