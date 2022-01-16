@@ -11,7 +11,7 @@ It includes:
 
 * [How to recognize command line arguments](https://github.com/eicc27/PixCrawl/wiki/Pixcrawl-101:-How-to-Pass-Proper-Command-Line-Arguments)
 
-* [How to use pixcrawl properly]()
+* [How to use pixcrawl properly](https://github.com/eicc27/PixCrawl/wiki/Pixcrawl-101:-Get-Familiar-with-PixCrawl)
 
 # Command line interface introduction
 
