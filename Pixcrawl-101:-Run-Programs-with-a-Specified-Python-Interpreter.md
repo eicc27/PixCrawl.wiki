@@ -54,10 +54,10 @@ Which means it successfully ran.
 Therefore, specifying a Python version is rather easy both on Windows and on Linux. It follows the aforementioned syntax which is generally rewritten as below:
 
 ## On windows:
-`>py <version> <python file> [<args>]`
+`cwd>py <version> <python file> [<args>]`
 
 ## On Linux:
-`>python<version> <python file> [<args>]`
+`cwd>python<version> <python file> [<args>]`
 
 # Working with specified Python virtual environment
 
@@ -67,16 +67,20 @@ Firstly, we have to figure out where the virtual environment we need is. In my s
 
 Then, activate it and run `foo.py` using the following steps, respectively on Windows and on Linux:
 
-## On Windows
+## On Windows:
 
 ```
 cwd>.\venv\Scripts\activate
 (venv) cwd>python .\foo.py [<args>]
 ```
+Where the green(maybe?) `venv` in the front indicates that you are in the virtual environment.
 
-## On Linux
+## On Linux:
 
 ```
 cwd>./venv/bin/activate                        <√<...
 cwd>python ./foo.py [<args>]           <√<venv<0s<...
 ```
+
+Where the right sidebar is the status of the terminal, and it simulates the situation where you use `zsh` and have installed `oh-my-zsh`.
+That `venv` is also a proper indicator.
