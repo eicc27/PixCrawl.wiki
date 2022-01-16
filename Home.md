@@ -9,7 +9,7 @@ It includes:
 
 * [How to use Python to run `.py`-extended files](https://github.com/eicc27/PixCrawl/wiki/Pixcrawl-101:-Run-Programs-with-a-Specified-Python-Interpreter)
 
-* How to recognize command line arguments
+* [How to recognize command line arguments](https://github.com/eicc27/PixCrawl/wiki/Pixcrawl-101:-How-to-Pass-Proper-Command-Line-Arguments)
 
 * How to use pixcrawl properly
 
