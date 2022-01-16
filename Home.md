@@ -5,7 +5,7 @@ Welcome to the PixCrawl wiki! This Wiki is occasionally maintained to guide you 
 This part ensures that you satisfy all the prerequisites of using Pixcrawl. Although some part of my program ensures that the buildup process won't be too complicated, it has been proved by some around me that few people know nothing about Python's virtual environment and browsers' user profiles, or even running the python program through command line. Therefore, in this section, it will not only tell you about how to set up a proper python environment, but will also guide you to type properly in command lines to have the program work.
 It includes:
 
-* How to setup a virtual environment manually in Python
+* [How to setup a virtual environment manually in Python](https://github.com/eicc27/PixCrawl/wiki/Pixcrawl-101:-Setting-up-Virtual-Environment)
 
 * How to use Python to run `.py`-extended files
 
