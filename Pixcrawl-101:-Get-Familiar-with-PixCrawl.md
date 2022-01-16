@@ -19,7 +19,8 @@ Mind out that any warning(colored yellow) and severe warning(colored maganta) is
 *Solution 1*: Read this Wiki and learn how to activate a virtual environment manually.
 
 *Solution 2*: There is two batch processing files called `run_pc.ps1` which corresponds to Windows platform and `run_pc.sh` on Linux. Directly run them:
-`PixCrawl> .\run_pc.ps1`
+
+`PixCrawl> .\run_pc.ps1 [<arguments>]`
 
 **Case 3**: You want to do some setups.
 
@@ -29,7 +30,7 @@ Mind out that any warning(colored yellow) and severe warning(colored maganta) is
 
 `--browser`: Set the browser you want to automate with. It can be either `firefox`, `edge`, or `chrome` (it also supports chromium although). In field tests, the browser will automatically pop up to browse the target urls (If `--headless` not set). You can directly see the difference then. It accepts one following argument, which specifies a browser.
 
-`--profile`: Set the corresponding profile to a browser. If you don't know where they are, there are some tricks:
+`--profile`: Set the corresponding profile to a browser. If you don't know where they are, here are some tricks:
 
 ## Firefox Profile:
 
