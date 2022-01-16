@@ -6,8 +6,11 @@ This part ensures that you satisfy all the prerequisites of using Pixcrawl. Alth
 It includes:
 
 > How to setup a virtual environment manually in Python
+
 > How to use Python to run `.py`-extended files
+
 > How to recognize command line arguments
+
 > How to use pixcrawl properly
 
 # Command line interface introduction
@@ -15,14 +18,21 @@ It includes:
 This part provides literal help analogous to which in `args.json`. Additionally, it provides some more information about each command line argument accepted and tells the functions and limitations they have.
 It includes:
 
-> -h, --help
-> --browser
-> -g, --get
-> -d, --database
-> --doujin
-> --cap
-> --mirror
-> --headless
+* -h, --help
+
+* --browser
+
+* -g, --get
+
+* -d, --database
+
+* --doujin
+
+* --cap
+
+* --mirror
+
+* --headless
 
 # Per-file specification
 
@@ -30,7 +40,9 @@ In this part, we discuss the main theme of designing each of the file included. 
 It includes:
 
 > cli.py
+
 > strformat.py
+
 > 
 
 # Unsolved problems
