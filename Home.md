@@ -7,7 +7,7 @@ It includes:
 
 * [How to setup a virtual environment manually in Python](https://github.com/eicc27/PixCrawl/wiki/Pixcrawl-101:-Setting-up-Virtual-Environment)
 
-* How to use Python to run `.py`-extended files
+* [How to use Python to run `.py`-extended files](https://github.com/eicc27/PixCrawl/wiki/Pixcrawl-101:-Run-Programs-with-a-Specified-Python-Interpreter)
 
 * How to recognize command line arguments
 
