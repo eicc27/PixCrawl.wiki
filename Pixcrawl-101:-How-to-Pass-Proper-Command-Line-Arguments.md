@@ -8,7 +8,7 @@ It is pretty hard to say without a proper example. Take this instance into accou
 
  `pacman -S firefox`
 
-This command means to *install* *Firefox*. As you can guess out, `-S` suggests that the action you are now performing is installation, and `firefox` is the target. In this case, both '-S' and `firefox` are command line arguments.
+This command means to *install* *Firefox*. As you can guess out, `-S` suggests that the action you are now performing is installation, and `firefox` is the target. In this case, both `-S` and `firefox` are command line arguments.
 
 **Case 2**: Also on Linux. Suppose we have a directory called `My Nice Codes` located in the `home/Documents` directory. I don't want to open a file explorer and I want to have an insight into what it contains, we type:
 
