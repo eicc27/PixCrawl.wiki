@@ -32,18 +32,18 @@ Mind out that any warning(colored yellow) and severe warning(colored maganta) is
 
 `--profile`: Set the corresponding profile to a browser. If you don't know where they are, here are some tricks:
 
-## Firefox Profile:
+1. Firefox Profile:
 
-Type about:profiles in the address bar.
+  Type about:profiles in the address bar.
 
-## Edge Profile：
+2. Edge Profile：
  
-Type edge://version in the address bar.
+  Type edge://version in the address bar.
 
-## Chrome Profile:
+3. Chrome Profile:
 
-Type chrome://version in the address bar.
+  Type chrome://version in the address bar.
 
 It accepts two following arguments, first pointing out a browser, second setting a profile directory.
 
-*Solution 3*: Directly modify the corresponding configurations in `startups.py`. But *if you do not know the meaning of a specified option, just leave it alone*.
+*Solution 3*: Directly modify the corresponding configurations in `startups.json`. But *if you do not know the meaning of a specified option, just leave it alone*.
